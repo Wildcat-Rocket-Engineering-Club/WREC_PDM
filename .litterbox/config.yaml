@@ -1,0 +1,9 @@
+org: WREC
+org_name: Wildcat Rocket Enginering Club
+start_number: 100000001
+pn_base_digits: 9
+pn_variant_digits: 3
+assembly_variant_start: 500
+toolbox: none
+min_litterbox_version: 1.0.3
+format_version: 1
