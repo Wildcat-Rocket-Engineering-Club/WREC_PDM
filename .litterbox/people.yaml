@@ -14,5 +14,16 @@ people:
   access: owner
   roles: []
   active: true
+- id: jefferey-buskirk
+  name: Jefferey Buskirk
+  email: jgbuskirk@arizona.edu
+  host_names:
+  - JgBuskirk
+  access: member
+  roles:
+  - Chief
+  - Analysis
+  - Responsible Engineer
+  active: true
 superuser_roles:
 - Chief
