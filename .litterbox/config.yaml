@@ -7,3 +7,10 @@ assembly_variant_start: 500
 toolbox: none
 min_litterbox_version: 1.0.3
 format_version: 1
+projects:
+- name: Valentina
+  prefix: '101'
+  lead: jefferey-buskirk
+  members:
+  - dsheppard2
+  restricted: true
