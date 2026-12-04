@@ -1,0 +1,18 @@
+roles:
+- Responsible Engineer
+- Manufacturing
+- Quality
+- Analysis
+- Manager
+- Chief
+people:
+- id: dsheppard2
+  name: Douglas Sheppard
+  email: dsheppard1@arizona.edu
+  host_names:
+  - dsheppard2
+  access: owner
+  roles: []
+  active: true
+superuser_roles:
+- Chief
