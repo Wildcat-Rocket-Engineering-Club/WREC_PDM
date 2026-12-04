@@ -19,7 +19,7 @@ people:
   email: jgbuskirk@arizona.edu
   host_names:
   - JgBuskirk
-  access: member
+  access: admin
   roles:
   - Chief
   - Analysis
