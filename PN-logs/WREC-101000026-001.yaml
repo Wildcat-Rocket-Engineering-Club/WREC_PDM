@@ -1,0 +1,23 @@
+format: 1
+org: WREC
+pn: '101000026-001'
+revision: A
+released_revision: ''
+name: 9396K92 High-Temperature Silicone O-Rings
+description: 9396K92_High-Temperature Silicone O-Rings.SLDPRT
+project: Valentina
+status: in_work
+cots: false
+imported: true
+import_path: C:\Users\meatg\Downloads\Valentina Nov28\Valentina Nov28\Engine\McMaster Bits\9396K92_High-Temperature
+  Silicone O-Rings.SLDPRT
+created_by: Douglas Sheppard
+created_by_id: dsheppard2
+created_at: '2026-12-06T21:40:18Z'
+approvals: []
+history:
+- event: created
+  by: Douglas Sheppard
+  at: '2026-12-06T21:40:18Z'
+  revision: A
+  by_id: dsheppard2

@@ -1,0 +1,27 @@
+format: 1
+org: WREC
+pn: '101000047-001'
+revision: A
+released_revision: ''
+name: Vent Pipe Support Retainer (1)
+description: Vent Pipe Support Retainer (1).SLDPRT
+project: Valentina
+status: in_work
+cots: false
+imported: true
+import_path: C:\Users\meatg\Downloads\Valentina Nov28\Valentina Nov28\McMaster Bitz\Vent Pipe Support
+  Retainer (1).SLDPRT
+created_by: Douglas Sheppard
+created_by_id: dsheppard2
+created_at: '2026-12-06T21:40:18Z'
+approvals: []
+configurations:
+  A:
+    own: []
+    named: Vent Pipe Support Retainer (1)
+history:
+- event: created
+  by: Douglas Sheppard
+  at: '2026-12-06T21:40:18Z'
+  revision: A
+  by_id: dsheppard2
