@@ -14,13 +14,151 @@ created_by: Douglas Sheppard
 created_by_id: dsheppard2
 created_at: '2026-12-06T21:40:18Z'
 approvals: []
+references:
+  A:
+  - WREC-101000000-001_A
+  - WREC-101000012-500_A
+  - WREC-101000029-001_A
+  - WREC-101000031-001_A
+  - WREC-101000032-001_A
+  - WREC-101000033-001_A
+  - WREC-101000034-001_A
+  - WREC-101000035-001_A
+  - WREC-101000036-001_A
+  - WREC-101000037-001_A
+  - WREC-101000039-001_A
+  - WREC-101000040-001_A
+  - WREC-101000043-001_A
+  - WREC-101000044-001_A
+  - WREC-101000048-001_A
+  - WREC-101000054-500_A
+  - WREC-101000059-001_A
+  - WREC-101000063-001_A
+  - WREC-101000067-500_A
+quantities:
+  A:
+    WREC-101000000-001_A: 1
+    WREC-101000012-500_A: 1
+    WREC-101000029-001_A: 1
+    WREC-101000031-001_A: 6
+    WREC-101000032-001_A: 6
+    WREC-101000033-001_A: 2
+    WREC-101000034-001_A: 1
+    WREC-101000035-001_A: 1
+    WREC-101000036-001_A: 2
+    WREC-101000037-001_A: 2
+    WREC-101000039-001_A: 1
+    WREC-101000040-001_A: 1
+    WREC-101000043-001_A: 1
+    WREC-101000044-001_A: 1
+    WREC-101000048-001_A: 1
+    WREC-101000054-500_A: 2
+    WREC-101000059-001_A: 1
+    WREC-101000063-001_A: 8
+    WREC-101000067-500_A: 1
+other_files:
+  A:
+  - file: C:\Users\meatg\AppData\Local\Temp\swx27188\VC~~\WREC-101000003-500_A\Downcomer Pipe^WREC-101000003-500_A.SLDPRT
+    toolbox: false
+  - file: C:\Users\meatg\AppData\Local\Temp\swx27188\VC~~\WREC-101000003-500_A\Ox Braided Hose^WREC-101000003-500_A.SLDPRT
+    toolbox: false
+  - file: C:\Users\meatg\AppData\Local\Temp\swx27188\VC~~\WREC-101000003-500_A\Part1^WREC-101000003-500_A.SLDPRT
+    toolbox: false
 configurations:
   A:
-    own: []
+    own:
+    - name: Valentina
+      id: 0
     named: Valentina
+    uses:
+      WREC-101000000-001_A:
+      - bananaforscale
+      WREC-101000012-500_A:
+      - Engine Assembly
+      WREC-101000029-001_A:
+      - 4112T22
+      WREC-101000031-001_A:
+      - 50675K118
+      WREC-101000032-001_A:
+      - 50675K126
+      WREC-101000033-001_A:
+      - 50675K163
+      WREC-101000034-001_A:
+      - 50675K173
+      WREC-101000035-001_A:
+      - 50675K262
+      WREC-101000036-001_A:
+      - 50675K468
+      WREC-101000037-001_A:
+      - 50675K481
+      WREC-101000039-001_A:
+      - 50675K613
+      WREC-101000040-001_A:
+      - 50785K322
+      WREC-101000043-001_A:
+      - 5799T27
+      WREC-101000044-001_A:
+      - 8549T17
+      WREC-101000048-001_A:
+      - Vent Tube
+      WREC-101000054-500_A:
+      - Valve Actuator
+      WREC-101000059-001_A:
+      - 4548K135
+      WREC-101000063-001_A:
+      - 92949A578
+      WREC-101000067-500_A:
+      - Tank SubAss
 history:
 - event: created
   by: Douglas Sheppard
   at: '2026-12-06T21:40:18Z'
   revision: A
   by_id: dsheppard2
+- event: references_updated
+  by: Douglas Sheppard
+  at: '2026-12-06T21:40:53Z'
+  revision: A
+  by_id: dsheppard2
+  references:
+    A:
+    - WREC-101000000-001_A
+    - WREC-101000012-500_A
+    - WREC-101000029-001_A
+    - WREC-101000031-001_A
+    - WREC-101000032-001_A
+    - WREC-101000033-001_A
+    - WREC-101000034-001_A
+    - WREC-101000035-001_A
+    - WREC-101000036-001_A
+    - WREC-101000037-001_A
+    - WREC-101000039-001_A
+    - WREC-101000040-001_A
+    - WREC-101000043-001_A
+    - WREC-101000044-001_A
+    - WREC-101000048-001_A
+    - WREC-101000054-500_A
+    - WREC-101000059-001_A
+    - WREC-101000063-001_A
+    - WREC-101000067-500_A
+  quantities:
+    A:
+      WREC-101000000-001_A: 1
+      WREC-101000012-500_A: 1
+      WREC-101000029-001_A: 1
+      WREC-101000031-001_A: 6
+      WREC-101000032-001_A: 6
+      WREC-101000033-001_A: 2
+      WREC-101000034-001_A: 1
+      WREC-101000035-001_A: 1
+      WREC-101000036-001_A: 2
+      WREC-101000037-001_A: 2
+      WREC-101000039-001_A: 1
+      WREC-101000040-001_A: 1
+      WREC-101000043-001_A: 1
+      WREC-101000044-001_A: 1
+      WREC-101000048-001_A: 1
+      WREC-101000054-500_A: 2
+      WREC-101000059-001_A: 1
+      WREC-101000063-001_A: 8
+      WREC-101000067-500_A: 1
