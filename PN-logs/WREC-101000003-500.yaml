@@ -162,3 +162,20 @@ history:
       WREC-101000059-001_A: 1
       WREC-101000063-001_A: 8
       WREC-101000067-500_A: 1
+- event: checked_out
+  by: Douglas Sheppard
+  at: '2026-12-07T15:28:52Z'
+  revision: A
+  by_id: dsheppard2
+  files:
+  - cad/WREC-101000003-500_A.SLDASM
+  - cad/WREC-101000003-500_A.SLDDRW
+  - cad/WREC-101000003-500_A.smg
+- event: checked_in
+  by: Douglas Sheppard
+  at: '2026-12-07T15:29:34Z'
+  revision: A
+  by_id: dsheppard2
+  files:
+  - cad/WREC-101000003-500_A.smg
+  comment: made a composer file. Started work on engine assembly instructions
