@@ -1,0 +1,7 @@
+at: '2026-12-07T00:22:04Z'
+by: Douglas Sheppard
+scope: project
+project: Valentina
+ops:
+- op: delete
+  folder: 4285c998
